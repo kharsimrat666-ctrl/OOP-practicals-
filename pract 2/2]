@@ -53,7 +53,7 @@ int main()
         s[i].showData();
     }
 
-    // Search student
+    // Search dent
     cout << "\nEnter Roll No to search: ";
     cin >> searchRoll;
 
